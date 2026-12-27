@@ -30,8 +30,9 @@ header.hero::after { content: ""; position: absolute; inset: 0; background: line
 header.hero h1 { margin: 0 0 12px; font-size: 2.5rem; line-height: 1.15; background: linear-gradient(90deg, #FDE68A, #FF9933 30%, #F472B6 62%, #22D3EE); -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 6s linear infinite; background-size: 200% auto; }
 @keyframes shine { to { background-position: 200% center; } }
 header.hero p.lead { margin: 0 auto 10px; max-width: 660px; font-size: 1.15rem; color: #E2E8F0; }
-.hero-points { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 18px auto 24px; max-width: 720px; }
-.hero-points span { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(4px); padding: 6px 14px; border-radius: 999px; font-size: .92rem; font-weight: 700; }
+.hero-bullets { list-style: none; margin: 18px auto 24px; padding: 0; max-width: 560px; text-align: left; }
+.hero-bullets li { padding: 5px 0 5px 30px; position: relative; font-weight: 700; font-size: 1.02rem; }
+.hero-bullets li::before { content: "\2022"; position: absolute; left: 8px; top: 4px; font-size: 1.35rem; line-height: 1; color: #F97316; }
 .btn { display: inline-block; padding: 12px 22px; margin: 4px; border-radius: 999px; font-weight: 800; text-decoration: none; transition: transform .25s ease, box-shadow .25s ease, filter .25s ease; }
 .btn:hover { transform: translateY(-3px) scale(1.02); filter: brightness(1.08); }
 .btn:active { transform: scale(.97); }
@@ -122,6 +123,7 @@ h2.sec { font-size: 1.7rem; margin: 0 0 6px; background: linear-gradient(90deg, 
 @keyframes fabpulse { 0%,100% { box-shadow: 0 12px 30px rgba(249,115,22,.55), 0 0 0 0 rgba(249,115,22,.45); } 50% { box-shadow: 0 12px 30px rgba(249,115,22,.55), 0 0 0 12px rgba(249,115,22,0); } }
 
 footer { background: #0F1626; border-top: 1px solid var(--line); color: #9AA7BD; text-align: center; padding: 30px 16px; }
+.terms { font-size: 11px; opacity: .65; margin-top: 12px; }
 footer a { color: #FDBA74; }
 
 @media (max-width: 600px) {
@@ -153,7 +155,13 @@ footer a { color: #FDBA74; }
 <div class="hero-inner">
 <h1>Hong Kong, Desi Style Mein!</h1>
 <p class="lead">Visa se veg khane tak — Indian travellers ke liye sab kuch simple Hindi mein, bilkul dost wali language mein.</p>
-<div class="hero-points"><span>✅ Visa / PAR</span><span>🚇 MTR + Octopus</span><span>🥗 Veg khana</span><span>📍 Hidden places</span><span>💰 Budget tips</span></div>
+<ul class="hero-bullets">
+<li>Visa / PAR — Hong Kong aane se pehle kya chahiye</li>
+<li>MTR + Octopus — sheher mein aane-jaane ka sabse sasta tareeka</li>
+<li>Veg khana — pure veg aur Jain options, area-wise</li>
+<li>Hidden places — bheed se door, asli Hong Kong</li>
+<li>Budget tips — trip sasta kaise karein</li>
+</ul>
 <p>
 <a class="btn btn-buy" href="#buy">📕 Buy Guides — HK$59 se</a>
 <a class="btn btn-ghost" href="#guides">Free Guides padho</a>
@@ -176,13 +184,12 @@ footer a { color: #FDBA74; }
 <h2 class="sec">Buy Guides — PDF</h2>
 <div class="sec-bar"></div>
 <p class="sec-sub">Apni Hong Kong trip ki poori planning ek hi PDF mein — Hindi mein, step by step. Neeche se apna guide chuno aur turant download karo.</p>
-<p class="norefund">⚠️ Digital product hai — khareedne ke baad refund nahi hoga.</p>
 <div class="buy-why"><span>🇮🇳 Hindi mein likhe</span><span>📄 PDF — turant download</span><span>🗺️ 4 guides — trip planning se Disneyland tak</span></div>
 <div class="cards">
-<div class="card reveal"><img src="assets/hero-skyline.jpg" alt="Hong Kong skyline raat mein — Victoria Harbour"><div class="card-body"><h3>Hong Kong Guide for Indian Tourists — Hindi Mein</h3><p class="price">HK$59</p><p class="pages">14 pages &middot; PDF download</p><p class="desc">Visa/PAR, airport se sheher, MTR + Octopus, veg khana, hidden places, 3-day itinerary, budget aur checklist — poora guide ek hi PDF mein.</p><p><a class="btn btn-buy" href="https://payhip.com/b/EcPiJ" target="_blank" rel="noopener">Buy Now — HK$59</a></p><p class="norefund-small">Digital product hai — khareedne ke baad refund nahi hoga.</p></div></div>
-<div class="card reveal"><img src="assets/veg-thali.jpg" alt="Indian veg thali — dal, sabzi, roti aur chawal"><div class="card-body"><h3>Hong Kong Pure Veg &amp; Jain Food Guide — Hindi Mein</h3><p class="price">HK$59</p><p class="pages">11 pages &middot; PDF download</p><p class="desc">Jain vs vegan, order karne ke phrase cards, 17 verified restaurants, 7-Eleven aur supermarket veg options, budget aur checklist.</p><p><a class="btn btn-buy" href="https://payhip.com/b/fXodO" target="_blank" rel="noopener">Buy Now — HK$59</a></p><p class="norefund-small">Digital product hai — khareedne ke baad refund nahi hoga.</p></div></div>
-<div class="card reveal"><img src="assets/bus-nathan-road.jpg" alt="Hong Kong ki double-decker bus Nathan Road par"><div class="card-body"><h3>Hong Kong Budget Planner for Indians — Hindi Mein</h3><p class="price">HK$71</p><p class="pages">12 pages &middot; PDF download</p><p class="desc">Trip ka poora budget plan — kharcha kahan kitna, bachane ke tareeke aur ready-made planner.</p><p><a class="btn btn-buy" href="https://payhip.com/b/lkbco" target="_blank" rel="noopener">Buy Now — HK$71</a></p><p class="norefund-small">Digital product hai — khareedne ke baad refund nahi hoga.</p></div></div>
-<div class="card reveal"><img src="assets/disneyland.jpg" alt="Hong Kong Disneyland mein castle ke upar fireworks"><div class="card-body"><h3>Hong Kong for Indian Families — 4-Day Itinerary + Disneyland — Hindi Mein</h3><p class="price">HK$94</p><p class="pages">17 pages &middot; PDF download</p><p class="desc">4 din ka timed plan — Day 1 TST, Day 2 Disneyland, Day 3 Peak + Central, Day 4 Lantau — age-wise ride guide, stroller tips aur family budget.</p><p><a class="btn btn-buy" href="https://payhip.com/b/s0yF1" target="_blank" rel="noopener">Buy Now — HK$94</a></p><p class="norefund-small">Digital product hai — khareedne ke baad refund nahi hoga.</p></div></div>
+<div class="card reveal"><img src="assets/hero-skyline.jpg" alt="Hong Kong skyline raat mein — Victoria Harbour"><div class="card-body"><h3>Hong Kong Guide for Indian Tourists — Hindi Mein</h3><p class="price">HK$59</p><p class="pages">14 pages &middot; PDF download</p><p class="desc">Visa/PAR, airport se sheher, MTR + Octopus, veg khana, hidden places, 3-day itinerary, budget aur checklist — poora guide ek hi PDF mein.</p><p><a class="btn btn-buy" href="https://payhip.com/b/EcPiJ" target="_blank" rel="noopener">Buy Now — HK$59</a></p></div></div>
+<div class="card reveal"><img src="assets/veg-thali.jpg" alt="Indian veg thali — dal, sabzi, roti aur chawal"><div class="card-body"><h3>Hong Kong Pure Veg &amp; Jain Food Guide — Hindi Mein</h3><p class="price">HK$59</p><p class="pages">11 pages &middot; PDF download</p><p class="desc">Jain vs vegan, order karne ke phrase cards, 17 verified restaurants, 7-Eleven aur supermarket veg options, budget aur checklist.</p><p><a class="btn btn-buy" href="https://payhip.com/b/fXodO" target="_blank" rel="noopener">Buy Now — HK$59</a></p></div></div>
+<div class="card reveal"><img src="assets/bus-nathan-road.jpg" alt="Hong Kong ki double-decker bus Nathan Road par"><div class="card-body"><h3>Hong Kong Budget Planner for Indians — Hindi Mein</h3><p class="price">HK$71</p><p class="pages">12 pages &middot; PDF download</p><p class="desc">Trip ka poora budget plan — kharcha kahan kitna, bachane ke tareeke aur ready-made planner.</p><p><a class="btn btn-buy" href="https://payhip.com/b/lkbco" target="_blank" rel="noopener">Buy Now — HK$71</a></p></div></div>
+<div class="card reveal"><img src="assets/disneyland.jpg" alt="Hong Kong Disneyland mein castle ke upar fireworks"><div class="card-body"><h3>Hong Kong for Indian Families — 4-Day Itinerary + Disneyland — Hindi Mein</h3><p class="price">HK$94</p><p class="pages">17 pages &middot; PDF download</p><p class="desc">4 din ka timed plan — Day 1 TST, Day 2 Disneyland, Day 3 Peak + Central, Day 4 Lantau — age-wise ride guide, stroller tips aur family budget.</p><p><a class="btn btn-buy" href="https://payhip.com/b/s0yF1" target="_blank" rel="noopener">Buy Now — HK$94</a></p></div></div>
 </div>
 <p class="store-link">Saare guides yahan bhi milenge: <a href="https://payhip.com/IndianDesiHk" target="_blank" rel="noopener">payhip.com/IndianDesiHk</a></p>
 </section>
@@ -439,6 +446,7 @@ footer a { color: #FDBA74; }
 <p><strong>Indian Desi Hk</strong> — Hong Kong, Indian style 🇮🇳🇭🇰</p>
 <p><a href="https://www.instagram.com/indiandesihk" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.youtube.com/@IndianDesiHk" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://payhip.com/IndianDesiHk" target="_blank" rel="noopener">Buy Guides (Payhip)</a></p>
 <p>Content: @IndianDesiHk ki Muse website se. Fares aur timings badal sakte hain — jaane se pehle official website par check kar lena.</p>
+<p class="terms">Terms &amp; Conditions: Digital product hai — khareedne ke baad refund nahi hoga.</p>
 </footer>
 <script>
 (function () {
